@@ -1,11 +1,6 @@
 # 👋 Hello, My name is **Yao**! 👋
 Welcome to my GitHub!
 
-"It works on my machine"  ¯\\_(ツ)_/¯
-
-## About Me
-📚 Just another struggling Computer Science student. Pls send help.
-
 ### Languages
 ![image](https://img.shields.io/badge/PYTHON-%23333333?style=for-the-badge&logo=Python)
 ![image](https://img.shields.io/badge/JAVASCRIPT-%23333333?style=for-the-badge&logo=Javascript)
