@@ -1,35 +1,23 @@
-# 👋 Hello, My name is **Yao**! 👋
-Welcome to my GitHub!
+# Hi, I’m Yao 👋
 
-### Languages
-![image](https://img.shields.io/badge/PYTHON-%23333333?style=for-the-badge&logo=Python)
-![image](https://img.shields.io/badge/JAVASCRIPT-%23333333?style=for-the-badge&logo=Javascript)
-![image](https://img.shields.io/badge/C-%23333333?style=for-the-badge&logo=C&logoColor=blue)
-![image](https://img.shields.io/badge/C%2B%2B-%23333333?style=for-the-badge&logo=cplusplus&logoColor=blue)
-![image](https://img.shields.io/badge/C%23-%23333333?style=for-the-badge&logo=csharp&logoColor=green)
-![image](https://img.shields.io/badge/MYSQL-%23333333?style=for-the-badge&logo=mysql)
+My work spans Python inference services, C++ plugins for Unreal Engine, and web APIs in C#.
 
+![Python](https://img.shields.io/badge/Python-253044?style=for-the-badge&logo=python&logoColor=FFD43B)
+![C++](https://img.shields.io/badge/C%2B%2B-253044?style=for-the-badge&logo=cplusplus&logoColor=81C8FF)
+![C#](https://img.shields.io/badge/C%23-253044?style=for-the-badge&logo=dotnet&logoColor=C6B5FF)
+![PyTorch](https://img.shields.io/badge/PyTorch-253044?style=for-the-badge&logo=pytorch&logoColor=FF8065)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-253044?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-253044?style=for-the-badge&logo=linux&logoColor=FFD43B)
 
-### Frameworks
-![image](https://img.shields.io/badge/REACT%20NATIVE-%23333333?style=for-the-badge&logo=react)
-![image](https://img.shields.io/badge/ASP.NET-%23333333?style=for-the-badge&logo=dotnet)
-![image](https://img.shields.io/badge/EXPO-%23333333?style=for-the-badge&logo=expo)
-![image](https://img.shields.io/badge/PyQT5-%23333333?style=for-the-badge&logo=qt)
+## Technical skills
 
+- **Languages** · Python, C++, C#, JavaScript, C
+- **AI & speech** · PyTorch, CUDA, llama.cpp, VoxCPM2, OpenAI, ElevenLabs
+- **Graphics & animation** · Unreal Engine, MetaHuman, Blueprints, Audio2Face, Pixel Streaming, HDRI lighting
+- **Frameworks & libraries** · ASP.NET Core, React Native, Expo, PyQt5, discord.py
+- **Infrastructure & data** · Linux, Docker, Google Compute Engine, MySQL, SQL Server, Firebase
+- **Testing** · pytest, MSTest, Selenium, Apache JMeter
 
-### Technologies & Services
-![image](https://img.shields.io/badge/Docker-%23333333?style=for-the-badge&logo=docker)
-![image](https://img.shields.io/badge/FIREBASE-%23333333?style=for-the-badge&logo=firebase)
-![image](https://img.shields.io/badge/Google%20Compute%20Engine-%23333333?style=for-the-badge&logo=googlecloud)
-![image](https://img.shields.io/badge/OPENAI-%23333333?style=for-the-badge&logo=openai)
-![image](https://img.shields.io/badge/discord.py-%23333333?style=for-the-badge&logo=discord)
-
-
-### Testing Tools
-![image](https://img.shields.io/badge/Pytest-%23333333?style=for-the-badge&logo=pytest)
-![image](https://img.shields.io/badge/APACHE%20JMETER-%23333333?style=for-the-badge&logo=apachejmeter)
-![image](https://img.shields.io/badge/SELENIUM-%23333333?style=for-the-badge&logo=selenium)
-![image](https://img.shields.io/badge/MSTEST-%23333333?style=for-the-badge&logo=microsoft)
 
 <details>
 <p>
